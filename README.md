@@ -1,7 +1,7 @@
 ## About Me
 Security Researcher.
 
-📫 How to reach me: https://web3.okx.com/join/CONFLUX
+📫 How to reach me: https://invite.kraken.com/JDNW/119w1fan
 
 ## 关于我
 安全研究。
